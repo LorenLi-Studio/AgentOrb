@@ -1,0 +1,24 @@
+name: Bug report
+description: Share a reproducible issue without private data
+body:
+  - type: markdown
+    attributes:
+      value: Do not include credentials, task contents, real customer/family files, absolute personal paths or unredacted screenshots.
+  - type: input
+    attributes:
+      label: AgentOrb version, macOS version and architecture
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Mode
+      options:
+        - Independent
+        - Collaboration
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Steps, expected and actual behavior (redacted)
+    validations:
+      required: true

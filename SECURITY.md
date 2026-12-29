@@ -1,0 +1,2 @@
+# Security and responsible reporting
+Do not post credentials, customer files, recordings, prompts, real account/usage data or private screenshots in public issues. Report a redacted reproduction; use GitHub private vulnerability reporting if the repository owner enables it. Avoid testing on real confidential projects until you have independently verified your setup. Do not expose the local server to another machine, disable permissions, or install unreviewed dependencies. This is a beta, not a security-audited production service.

@@ -1,0 +1,6 @@
+# Third-party acknowledgments
+- [AgentFlow 3.0.0](https://github.com/harun-yardimci/agentflow), Copyright 2025 Harun Yardimci, Apache-2.0. Optional runtime is installed from npm, not bundled. License and NOTICE are reproduced in third-party/.
+- [TriBody-Agents](https://github.com/AFangTeam/TriBody-Agents), Copyright 2026 AFangTeam, MIT. Early design/monitoring reference; exact MIT license included to retain attribution conservatively. Not an installation dependency.
+- [MCP TypeScript SDK 1.32.3](https://github.com/modelcontextprotocol/typescript-sdk) and [Zod 4.6.7](https://github.com/colinhacks/zod), MIT per checked package metadata. Installed together with AgentFlow via the pinned npm lockfile. Their notices remain in the installed npm packages; no node_modules or provider binaries are distributed.
+- The liquid-nebula visual direction was developed with Antigravity and inspired by public glass-sphere design references. The delivered Swift UI draws its own shapes; no external reference image or third-party logo asset is shipped. Provider names identify compatibility only; no affiliation or endorsement implied.
+- Verify source provenance and license obligations for any subsequently added asset or dependency before release.
